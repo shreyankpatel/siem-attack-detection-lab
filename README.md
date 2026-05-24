@@ -54,6 +54,8 @@ A home lab simulating a real-world attacker vs. defender scenario using Splunk a
 
 Built before any attacks were run. The dashboard is what an analyst stares at — anomalies surface automatically without knowing an attack is happening.
 
+All Splunk search queries used to build each panel are documented in [`configs/splunk-server/dashboard-searches.md`](configs/splunk-server/dashboard-searches.md).
+
 ![Dashboard Overview](images/splunk-dashboard-top.png)
 ![Dashboard Panels](images/splunk-dashboard-bottom.png)
 
